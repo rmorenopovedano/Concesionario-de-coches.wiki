@@ -1,0 +1,2 @@
+Welcome to the Concesionario-de-coches wiki!
+Repositorio donde se irán añadiendo las distintas versiones de un programa que gestiona un concesionario de coches. Este programa estará creado exclusivamente por el alumno de 1º de DAW D. Raúl Moreno Povedano. 
